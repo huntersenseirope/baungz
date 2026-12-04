@@ -1,0 +1,50 @@
+{
+  "name": "quanti-playbooks",
+  "description": "Quanti playbooks: step-by-step guides that Claude runs with you, on top of the Quanti connector.",
+  "owner": {
+    "name": "Quanti",
+    "url": "https://www.quanti.io"
+  },
+  "plugins": [
+    {
+      "name": "quanti-customer-audiences",
+      "source": "./plugins/quanti-customer-audiences",
+      "description": "Build an audience from your customers' orders and send it every day to Meta and Google Ads, step by step, without writing SQL."
+    },
+    {
+      "name": "quanti-sgtm-server-to-server",
+      "source": "./plugins/quanti-sgtm-server-to-server",
+      "description": "Move an existing server-side GTM setup, hosted by another provider or by yourself, to a Quanti server, step by step."
+    },
+    {
+      "name": "quanti-ads-aggregation",
+      "source": "./plugins/quanti-ads-aggregation",
+      "description": "Build one daily table of ad performance for every ad platform of your project (Google Ads, Meta, Pinterest, TikTok, Criteo...), the same columns for each, with data quality checks, step by step, without writing SQL."
+    },
+    {
+      "name": "quanti-weekly-report",
+      "source": "./plugins/quanti-weekly-report",
+      "description": "Get the same performance report every week or month: ad spend next to GA4 sessions and revenue, grouped into your own channels, each against the period before and last year, step by step, without writing SQL."
+    },
+    {
+      "name": "quanti-order-reconciliation",
+      "source": "./plugins/quanti-order-reconciliation",
+      "description": "Check your Shopify, PrestaShop or own orders one by one against GA4: the share GA4 saw each day, the days that broke, what the missed orders have in common. Read only, step by step, without writing SQL."
+    },
+    {
+      "name": "quanti-sgtm-client-to-server",
+      "source": "./plugins/quanti-sgtm-client-to-server",
+      "description": "Move a site from Google Tag Manager in the browser to server-side tagging with Quanti, step by step."
+    },
+    {
+      "name": "quanti-custom-attribution",
+      "source": "./plugins/quanti-custom-attribution",
+      "description": "Build attribution tables from your Quanti tag data: each conversion with the sessions that led to it, and what each channel gets under the models, windows and channel grouping you choose, step by step, without writing SQL."
+    },
+    {
+      "name": "quanti-affiliate-abuse",
+      "source": "./plugins/quanti-affiliate-abuse",
+      "description": "Find the devices that create many free orders under different accounts, put a figure on the affiliate commissions they earned, and export the sales to refuse or claim back, step by step, without writing SQL."
+    }
+  ]
+}
